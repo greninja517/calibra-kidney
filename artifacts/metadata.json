@@ -1,0 +1,43 @@
+{
+  "model_type": "XGBoost",
+  "num_classes": 4,
+  "img_size": [
+    224,
+    224
+  ],
+  "feature_order": [
+    "HOG",
+    "LBP",
+    "ColorHistogramHSV",
+    "GLCM"
+  ],
+  "feature_dim": 26372,
+  "class_labels": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "val_metrics": {
+    "accuracy": 0.6667,
+    "f1_weighted": 0.6203,
+    "precision_weighted": 0.7084,
+    "recall_weighted": 0.6667
+  },
+  "best_iteration": 113,
+  "xgb_params": {
+    "n_estimators": 300,
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 3,
+    "gamma": 0.1,
+    "reg_alpha": 0.1,
+    "reg_lambda": 1.0,
+    "use_label_encoder": false,
+    "eval_metric": "mlogloss",
+    "random_state": 42,
+    "n_jobs": -1
+  }
+}
